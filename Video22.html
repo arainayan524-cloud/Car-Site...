@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriveHub Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ABC.css">
+</head>
+<body>
+  <div class="page-glow page-glow-left"></div>
+  <div class="page-glow page-glow-right"></div>
+
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand-dot"></div>
+      <div>
+        <p class="brand-title">DriveHub Pakistan</p>
+        <p class="brand-subtitle">Premium Car Marketplace</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#">Used Cars</a>
+      <a href="#">New Cars</a>
+      <a href="#">Auto Store</a>
+      <a href="#">Guides</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="hero">
+      <p class="eyebrow">Trusted by 100k+ buyers</p>
+      <h1>Find your next car with confidence</h1>
+      <p class="hero-copy">Browse handpicked listings from top brands in Pakistan. Fast search, clean filters, and clear pricing in one place.</p>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search make or model (e.g. Civic, Corolla)">
+        <button id="searchBtn" type="button">Search Cars</button>
+      </div>
+      <p class="result-text" id="resultText">Showing all cars</p>
+    </section>
+
+    <section class="filter-panel">
+      <p class="filter-label">Filter by brand</p>
+      <div class="filters" id="filters">
+        <button class="active" type="button" onclick="filterBrand('all')">All</button>
+        <button type="button" onclick="filterBrand('toyota')">Toyota</button>
+        <button type="button" onclick="filterBrand('honda')">Honda</button>
+        <button type="button" onclick="filterBrand('suzuki')">Suzuki</button>
+        <button type="button" onclick="filterBrand('hyundai')">Hyundai</button>
+        <button type="button" onclick="filterBrand('bmw')">BMW</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="car-container" id="carContainer">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-note">
+    <p>DriveHub Pakistan - Verified listings - Better search experience</p>
+  </footer>
+
+  <script src="ABC.js"></script>
+</body>
+</html>
